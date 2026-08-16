@@ -15,21 +15,26 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hey, I'm Syed Vaseem 👋
+# Hey there! 👋
 
-CSE (AI & ML) student who spends way too much time turning random ideas into projects.
+I'm S. Vaseem, a CSE (AI & ML) student.
 
-I like building things, experimenting with new tech, and figuring stuff out along the way. Most of what I learn comes from actually making something and inevitably breaking it first. 😅
+I like building things and seeing how far I can take an idea once it gets stuck in my head.
 
-### A little about me
+Most of what I learn comes from making projects, breaking them, fixing them, and probably breaking them again.
 
-* 💻 I enjoy building web & full-stack projects
-* 🤖 Exploring AI/ML and trying to build useful things with it
-* 🧩 I enjoy solving problems and figuring out why things don't work
-* 🔧 Always experimenting with new tools, frameworks, and ideas
-* 🚀 Hackathons and side projects are where I learn the most
-* 📚 Currently focused on becoming a better developer, one project at a time
+I mainly work with JavaScript, React, Node.js, and PostgreSQL, but I like trying out new technologies whenever something catches my attention.
 
+I'm currently exploring AI/ML, full-stack development, and backend systems.
 
-**Currently learning → Currently building → Always curious.**
+I have a bunch of projects here, from small experiments to things I've built for college, hackathons, and just because I wanted to see if I could make them.
+
+### Fun Facts:
+
+* I learn better by building than by just watching tutorials
+* I can spend hours trying to fix one stupid bug 😭
+* I like experimenting with random tech just to see how it works
+* I enjoy turning random ideas into actual projects
+* Still figuring things out, but always building something
+
 
